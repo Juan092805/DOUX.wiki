@@ -7,3 +7,4 @@
    - `views/` → controladores  
    - `templates/` → frontend (HTML)  
    - `static/` → CSS, JS, imágenes  
+---
