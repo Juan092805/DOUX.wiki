@@ -18,39 +18,6 @@ DOUX es una plataforma de comercio electrónico especializada en **ropa streetwe
 ---
 
 
-# Guía de Estilo de Programación
-
-1. **Lenguaje:** Python 3.11, Django 4.x.  
-2. **Estilo:** Seguir PEP8.  
-3. **Nombres de variables y métodos:** en inglés, en minúscula, con guiones bajos (`snake_case`).  
-4. **Nombres de clases:** usar `CamelCase`.  
-5. **Estructura de carpetas:**  
-   - `models/` → modelos de datos  
-   - `views/` → controladores  
-   - `templates/` → frontend (HTML)  
-   - `static/` → CSS, JS, imágenes  
-
----
-
-# Reglas de Programación
-
-## Para Modelos
-- Todo modelo debe heredar de `models.Model`.  
-- Cada modelo debe tener un campo `created_at` y `updated_at`.  
-
-## Para Vistas
-- Toda vista debe estar asociada a una URL en `urls.py`.  
-- Todas las vistas deben extender `base.html`.  
-
-## Para Rutas
-- Toda ruta debe tener un nombre único (`name="..."`).  
-
-## Para Templates
-- Todos los templates deben estar en formato `.html`.  
-- Usar bloques `{% block content %}` para extender plantillas.  
-
----
-
 # Funcionalidades Interesantes
 
 1. **Búsqueda de productos por nombre**  
