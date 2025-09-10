@@ -12,3 +12,4 @@
 ## Para Templates
 - Todos los templates deben estar en formato `.html`.  
 - Usar bloques `{% block content %}` para extender plantillas.  
+---
