@@ -1,5 +1,6 @@
 ## 1. Logo del equipo
-*(Aquí se inserta la imagen del logo del equipo cuando esté listo, por ejemplo con `![Logo DOUX](ruta/logo.png)`)*
+![Doux](https://github.com/user-attachments/assets/62c36c34-ba51-403e-b0bd-c351bbd4df2e)
+
 
 ## 2. Modelo Verbal Definitivo
 El proyecto consiste en un **sistema web en Django** con base de datos SQLite3 que permitirá:  
