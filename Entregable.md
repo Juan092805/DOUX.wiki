@@ -40,3 +40,4 @@ Las clases principales del dominio son:
 - **Vista (View):** Controladores en Django (views.py) para cada módulo.  
 - **Template (Template):** HTML + CSS + JS para interfaz de usuario.  
 - **Base de Datos:** SQLite3.  
+---
