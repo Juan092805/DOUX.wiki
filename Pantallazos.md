@@ -1,6 +1,7 @@
 
 - Catálogo de productos:  
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/3018c526-798f-4cc0-a7fa-46116c2f4416" />
+
 ---
 
 - Carrito de compras:  
