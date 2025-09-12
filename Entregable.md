@@ -30,8 +30,8 @@ El desarrollo de este proyecto ofrece múltiples beneficios:
 
 ## 3. Diagrama de Clases
 
-<img width="3840" height="3076" alt="Untitled diagram _ Mermaid Chart-2025-09-12-030759" src="https://github.com/user-attachments/assets/985d08bc-a851-4e19-a8ad-5edefe37ecb9" />
-erbal Definitivo
+<img width="1500" height="1500" alt="Untitled diagram _ Mermaid Chart-2025-09-12-030759" src="https://github.com/user-attachments/assets/985d08bc-a851-4e19-a8ad-5edefe37ecb9" />
+
 
 ## 4. Diagrama de Arquitectura (MVT)
 
