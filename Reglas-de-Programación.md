@@ -23,7 +23,6 @@ En este proyecto Django se definieron reglas esenciales para mantener la calidad
 1. Cada modelo debe tener un método `__str__` para mostrar una representación legible.
 2. Los campos `slug` deben generarse automáticamente con `slugify` para URLs limpias.
 3. Los modelos relacionados deben usar `related_name` para mejorar la claridad en las consultas.
-4. Mantener las relaciones protegidas con `on_delete=models.PROTECT` o `CASCADE` según corresponda.
 
 ---
 
