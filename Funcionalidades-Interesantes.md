@@ -42,7 +42,7 @@ En este proyecto se implementaron 4 funcionalidades principales:
   - Calcular subtotal y total.  
   - Proceder al pago → se genera un pedido en el historial.  
 
----
+
 
 
 ---
